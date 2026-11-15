@@ -16,3 +16,20 @@
 .chords-error:focus {
 	border-color: var(--text-error);
 }
+
+/* Phones: let each chord's fields wrap onto two rows instead of squeezing into one */
+.is-phone .chords-chord-setting .setting-item-control {
+	flex-wrap: wrap;
+	justify-content: flex-start;
+	gap: var(--size-4-2);
+}
+
+.is-phone .chords-chord-setting .chords-key {
+	width: 25%;
+}
+
+.is-phone .chords-chord-setting .chords-search,
+.is-phone .chords-chord-setting .chords-text-area {
+	flex: 1 1 60%;
+	width: auto;
+}

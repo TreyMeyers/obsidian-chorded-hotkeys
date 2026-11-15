@@ -6,6 +6,11 @@ import type { Editor } from "obsidian";
 export const NO_CHORDS_CLASS = "chords-disabled";
 
 /**
+ * The editable content of a CodeMirror editor. CodeMirror owns this DOM, so it's only edited through the editor API.
+ */
+export const CODEMIRROR_CONTENT_SELECTOR = ".cm-content";
+
+/**
  * A place where text was just typed and where a chord can replace it
  */
 export interface TextTarget {

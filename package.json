@@ -15,6 +15,8 @@
 	"author": "Trey Connor Meyers",
 	"license": "MIT",
 	"devDependencies": {
+		"@codemirror/state": "^6.7.6",
+		"@codemirror/view": "^6.43.13",
 		"@eslint/js": "^9.39.5",
 		"@types/node": "^26.6.6",
 		"esbuild": "^0.28.2",

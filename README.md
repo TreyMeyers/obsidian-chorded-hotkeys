@@ -33,6 +33,12 @@ By default they also work in other text fields, such as search, the command pale
 
 Outside the editor, template chords still need an open note for Templater, and the cursor is placed at the first `tp.file.cursor()` marker.
 
+### Mobile
+Chords work on Obsidian for iOS, iPadOS, and Android.
+- With a hardware keyboard, chords work the same as on desktop.
+- With an on-screen keyboard, tap the keys of a chord at the same time (e.g. with two thumbs). On-screen taps are less precise than key presses, so you may need to raise the delay: turn on *Set delay manually* and try a larger value.
+- Predictive keyboards such as Gboard work: each letter tapped counts, even while the keyboard is building up a word. Swipe typing and picking a suggestion insert whole words, so they never trigger chords.
+
 ## Tags 
 A tag is a special element added to a chord to augment its effect.
 Currently there is only one tag, the cursor tag. Adding '{c}' in the value field of a text chord will move the cursor to that position upon activation.

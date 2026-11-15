@@ -218,6 +218,7 @@ export default class ChordsSettingTab extends PluginSettingTab {
 					}));
 
 			chordSetting.infoEl.remove();
+			chordSetting.settingEl.addClass("chords-chord-setting");
 		});
 
 		this.displayDuplicates();

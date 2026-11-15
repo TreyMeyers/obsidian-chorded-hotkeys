@@ -1,4 +1,4 @@
-import { InsertionPoint, TextTarget, toSingleLine } from "./text-target";
+import { CODEMIRROR_CONTENT_SELECTOR, InsertionPoint, TextTarget, toSingleLine } from "./text-target";
 
 /**
  * A contenteditable element that isn't a CodeMirror editor, e.g. the inline title or a property value
@@ -13,8 +13,9 @@ export class ContentEditableTarget implements TextTarget {
 	 * @returns a target, or null if el isn't editable plain text
 	 */
 	public static from(el: HTMLElement): ContentEditableTarget | null {
-		// CodeMirror owns its DOM; editing it directly would desync the editor state
-		if (!el.isContentEditable || el.closest(".cm-editor")) return null;
+		// CodeMirror owns its content DOM; editing it directly would desync the editor state.
+		// Fields Obsidian renders around that content (inline title, properties) are fine.
+		if (!el.isContentEditable || el.closest(CODEMIRROR_CONTENT_SELECTOR)) return null;
 
 		return new ContentEditableTarget(el);
 	}
